@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "867262962394",
+    "project_id": "clipkart-bde59",
+    "storage_bucket": "clipkart-bde59.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:867262962394:android:b38660798ca58370d1e3e3",
+        "android_client_info": {
+          "package_name": "com.example.clipkart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBVp8fhw9hmwHqdyB6C3fbGeQv-g1BWDGE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
